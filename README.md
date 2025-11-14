@@ -1,5 +1,5 @@
 
-# PMRSMekar
+# PMRSMEKAR
 
 Aplikasi web berbasis Laravel untuk kebutuhan pengelolaan dan informasi PMR. Fokusnya sederhana: mudah dipasang, mudah digunakan.
 
